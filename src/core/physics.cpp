@@ -58,6 +58,24 @@ bool isDirectlyConnected(int fromF, int fromR, int toF, int toR,
                             return false;
                          }
 
+bool canTraverse(int targetFloor, int targetRoom, char connType,
+                 const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
+                 int emergencyTripsLeft, bool lift2Operational){
+                    (void)targetFloor;
+                    (void)targetRoom;
+                    switch (connType){
+                        case CONN_DOOR: return true;
+                        case CONN_WINDOW: return true;
+                        case CONN_LOCKED_DOOR:
+                            if (hasItem(inventory, inventoryCount, ENT_MASTER_KEY)) return true;
+                            break;
+                        case CONN_LIFT1: return true;
+                        case CONN_LIFT2:
+                            if (lift2Operational || emergencyTripsLeft > 0) return true;
+                            break;
+                    }
+                    return false;
+                 }
 
 void applyResourceDelta(int& energy, int& time, int deltaEnergy, int deltaTime){
     energy += deltaEnergy;
