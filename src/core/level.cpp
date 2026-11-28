@@ -1,5 +1,6 @@
 #include "level.h"
 #include "util.h"
+#include "physics.h"
 #include <fstream>
 #include <string>
 #include <iostream>
@@ -214,7 +215,12 @@ bool validateStartingRoom(int startFloor, int startRoom,
                           const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1]){
                              if (startFloor < 1 || startFloor > NUM_FLOORS) return false;
                              if (startRoom < 1 || startRoom > ROOMS_PER_FLOOR) return false;
-                             (void)horizontalConn;
+                             bool visited[NUM_FLOORS][ROOMS_PER_FLOOR] = {false};
+                             visited[startFloor-1][startRoom-1] = true;
+                             bool changed = true;
+                             while (changed){
+                                changed = false;
+                             }
                              return true;
                           }
 

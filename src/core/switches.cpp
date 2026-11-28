@@ -9,7 +9,7 @@ bool canUseLift1(int fromFloor, int toFloor){
 }
 
 bool canUseLift2(int fromFloor, int toFloor, bool lift2Operational, int emergencyTripsLeft){
-    if ((((fromFloor == 2) && (toFloor == 4 || toFloor == 5)) || (fromFloor == 4) && (toFloor == 2 || toFloor == 5) || (fromFloor == 5) && (toFloor == 4 || toFloor == 2)) && fromFloor != toFloor){
+    if ((((fromFloor == 2) && (toFloor == 4 || toFloor == 5)) || ((fromFloor == 4) && (toFloor == 2 || toFloor == 5)) || ((fromFloor == 5) && (toFloor == 4 || toFloor == 2))) && fromFloor != toFloor){
         if (lift2Operational || emergencyTripsLeft > 0) return true;
     }
     return false;
