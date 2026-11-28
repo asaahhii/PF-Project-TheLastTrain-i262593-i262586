@@ -220,8 +220,26 @@ bool validateStartingRoom(int startFloor, int startRoom,
                              bool changed = true;
                              while (changed){
                                 changed = false;
+                                for (int i = 0; i < NUM_FLOORS; i++){
+                                    for (int j = 0; j < ROOMS_PER_FLOOR; j++){
+                                        if (!visited[i][j]) continue;
+                                        for (int k = 0; k < NUM_FLOORS; k++){
+                                            for (int l = 0; l < ROOMS_PER_FLOOR; l++){
+                                                if (visited[k][l]) continue;
+                                                char constant;
+                                                if (isDirectlyConnected(i+1, j+1, k+1, l+1, horizontalConn, constant)){
+                                                    if (constant != CONN_LOCKED_DOOR){
+                                                        visited[k][l] = true;
+                                                        changed = true;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
                              }
-                             return true;
+                             if (visited[0][1] && visited[4][1]) return true;
+                             else return false;
                           }
 
 
