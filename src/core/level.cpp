@@ -6,6 +6,14 @@
 using namespace std;
 // Modular implementation using primitive arrays for map parsing and verification
 
+static bool verifyItem(char item){
+    if (item == ENT_MASTER_KEY || item == ENT_ENERGY_PACK || item == ENT_EMERGENCY_TOOLKIT || 
+        item == ENT_CLUE_4 || item == ENT_FUSE || item == ENT_CAT || item == ENT_CONTROL_PANEL || 
+        item == ENT_LIFT_PASS || item == ENT_PASSENGER || item == ENT_MEDICAL_KIT || 
+        item == ENT_EMERGENCY_CARD || item == ENT_CLUE_2 || item == ENT_CLUE_7 || 
+        item == ENT_CABINET_TRAIN_KEY || item == ENT_CAT_CARRIER || item == ENT_OBSERVATION_TOKEN) return true;
+    else return false;
+}
 bool loadBuildingMap(const char* filename,
                      char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
                      char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
@@ -25,14 +33,172 @@ bool loadBuildingMap(const char* filename,
                         int count = 0;
                         while (getline(file,line)){
                             int length = line.length();
-                            if (length <= 11) continue;
+                            if (length <= 44) continue;
                             if (line[10] != 'F' || line[11] < '1' || line[11] > '5') continue;
                             else count++;
                             int floor = (line[11] - '0') - 1;
-                            cout << "found floor " << floor+1 << " index " << floor << endl;
+                            for (int c = 0; c < 3; c++){
+                                if ((floor == 1 || floor == 0) && (c == 1)) continue;
+                                if (line[20 + 12*c] == CONN_DOOR || line[20 + 12*c] == CONN_WINDOW || line[20 + 12*c] == CONN_LOCKED_DOOR || line[20 + 12*c] == CONN_SOLID_WALL){
+                                    horizontalConn[floor][c] = line[20 + 12*c];
+                                    // cout << horizontalConn[floor][c];
+                                }
+                                else{
+                                    file.close();
+                                    return false;
+                                }
+                            }
+                            string entline;
+                            getline(file,entline);
+                            if (entline.length() < 56) return false;
+                            for (int r = 0; r <= 3; r++){
+                                for (int p = 9+12*r; p <= 19+12*r; p++){
+                                    if (entline[p] == ' ') continue;
+                                    if (!verifyItem(entline[p])) return false;
+                                    if (entityCounts[floor][r] < MAX_ENTITIES_PER_ROOM){
+                                        roomEntities[floor][r][entityCounts[floor][r]] = entline[p];
+                                        entityCounts[floor][r]++;
+                                    }
+                                    else{
+                                        file.close();
+                                        return false;
+                                    }
+                                    // cout << "Floor " << floor+1 << " Room " << r+1 << " Item: " << entline[p] << endl;
+                                }
+                            }
                             if (count == 5) break;
                         }
                         file.close();
                         if (count == 5) return true;
                         else return false;
+
                     }
+
+static int strToNumber(char* text){
+    if (text == nullptr) return -1;
+    int num = 0;
+    if (text[0] == '\0') return -1;
+    for (int i = 0; text[i] != '\0'; i++){
+        num*=10;
+        if (text[i] < '0' || text[i] > '9') return -1;
+        if (i > 5) return -1;
+        num += (text[i] - '0');
+    }
+    return num;
+}
+
+static int convToBool(char* text){
+    if (stringEquals(text, "YES")) return 1;
+    else if (stringEquals(text, "NO")) return 0;
+    else return -1;
+}
+bool loadInitialState(const char* filename,
+                      int& playerFloor, int& playerRoom,
+                      int& energy, int& time, int& score,
+                      char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount,
+                      bool objectives[NUM_OBJECTIVES], int& emergencyTripsLeft){
+                        (void)playerFloor;
+                        (void)playerRoom;
+                        (void)inventory;
+                        ifstream file(filename);
+                        if (!file) return false;
+                        inventoryCount = 0;
+                        emergencyTripsLeft = 0;
+                        for (int i = 0; i < NUM_OBJECTIVES; i++) objectives[i] = false;
+                        bool seenEnergy = false;
+                        bool seenTime = false;
+                        bool seenScore = false;
+                        char line[MAX_LINE_LEN];
+                        while (file.getline(line, MAX_LINE_LEN)){
+                            trimWhitespace(line);
+                            if (line[0] == '\0') continue;
+                            int colon = 0;
+                            while (line[colon] != '\0' && line[colon] != ':') colon++;
+                            if (line[colon] == '\0') return false;
+                            if (colon == 0) return false;
+                            line[colon] = '\0';
+                            int i;
+                            for (i = colon+1; line[i] != '\0'; i++){}
+                            char key[colon+1], value[i-colon];
+                            for (int j = 0; j < colon+1; j++){
+                                key[j] = line[j];
+                            }
+                            for (int j = colon+1; j <= i; j++){
+                                value[j - (colon+1)] = line[j];
+                            }
+                            trimWhitespace(key);
+                            trimWhitespace(value);
+
+                            if (stringEquals(key, "INITIAL_ENERGY")){
+                                int number = strToNumber(value);
+                                if (number == -1) return false;
+                                else if (number > MAX_ENERGY) return false;
+                                energy = number;
+                                seenEnergy = true;
+                            }
+                            else if (stringEquals(key, "INITIAL_TIME")){
+                                int number = strToNumber(value);
+                                if (number == -1) return false;
+                                else if (number > MAX_TIME) return false;
+                                time = number;
+                                seenTime = true;
+                            }
+                            else if (stringEquals(key, "INITIAL_SCORE")){
+                                int number = strToNumber(value);
+                                if (number == -1) return false;
+                                score = number;
+                                seenScore = true;
+                            }
+                            else if (stringEquals(key, "INITIAL_INVENTORY")){
+                                if (!stringEquals(value, "NONE")) return false;
+                            }
+                            else if (stringEquals(key, "CLUES_COLLECTED")){
+                                if (!stringEquals(value, "NONE")) return false;
+                            }
+                            else if (stringEquals(key, "PASSENGER_RESCUED")){
+                                int number = convToBool(value);
+                                if (number == -1) return false;
+                                if (number == 1) objectives[OBJ_PASSENGER_RESCUED] = true;
+                            }
+                            else if (stringEquals(key, "CAT_RESCUED")){
+                                int number = convToBool(value);
+                                if (number == -1) return false;
+                                if (number == 1) objectives[OBJ_CAT_SECURED] = true;
+                            }
+                            else if (stringEquals(key, "CABINET_UNLOCKED")){
+                                int number = convToBool(value);
+                                if (number == -1) return false;
+                                if (number == 1) objectives[OBJ_CABINET_UNLOCKED] = true;
+                            }
+                            else if (stringEquals(key, "TRAIN_KEY_COLLECTED")){
+                                int number = convToBool(value);
+                                if (number == -1) return false;
+                                if (number == 1) objectives[OBJ_TRAIN_KEY] = true;
+                            }
+                            else if (stringEquals(key, "FUSE_INSTALLED")){
+                                int number = convToBool(value);
+                                if (number == -1) return false;
+                                if (number == 1) objectives[OBJ_FUSE_INSTALLED] = true;
+                            }
+                            else if (stringEquals(key, "LIFT_PASS_COLLECTED")){
+                                int number = convToBool(value);
+                                if (number == -1) return false;
+                                if (number == 1) objectives[OBJ_LIFT_PASS] = true;
+                            }
+                            else if (stringEquals(key, "TRAIN_PREPARED")){
+                                int number = convToBool(value);
+                                if (number == -1) return false;
+                                if (number == 1) objectives[OBJ_TRAIN_PREPARED] = true;
+                            }
+                            else if (stringEquals(key, "PLAYER_AT_TRAIN")){}
+                            else if (stringEquals(key, "GAME_STATUS")){}
+                            else if (stringEquals(key, "START_ROOM")){}
+                            else if (stringEquals(key, "MAX_ENERGY")){}
+                            else if (stringEquals(key, "MAX_TIME")){}
+                            else return false;
+                        }
+
+                        if (seenEnergy && seenTime && seenScore) return true;
+                        else return false;
+                      }
+
