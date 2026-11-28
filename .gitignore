@@ -1,0 +1,11 @@
+# compiled programs
+test_level
+test_viewer
+last_train
+
+# temporary test files
+test_level.cpp
+test_viewer.cpp
+
+# Mac system files
+.DS_Store
