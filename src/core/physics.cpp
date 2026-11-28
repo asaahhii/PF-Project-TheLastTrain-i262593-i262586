@@ -44,6 +44,18 @@ bool isDirectlyConnected(int fromF, int fromR, int toF, int toR,
                                     return true;
                                 }
                             }
+
+                            if (((fromR == 2 || fromR == 3) && (toR == 2 || toR == 3)) && ((fromF == 1 && toF == 2) || (fromF == 2 && toF == 1))){
+                                outConnType = CONN_LIFT1;
+                                return true;
+                            }
+
+                            if ((fromR == toR && fromR == 4) && (fromF != toF && (fromF == 2 || fromF == 4 || fromF == 5) && (toF == 2 || toF == 4 || toF ==5))){
+                                outConnType = CONN_LIFT2;
+                                return true;
+                            }
+
+                            return false;
                          }
 
 
