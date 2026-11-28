@@ -69,6 +69,14 @@ bool loadBuildingMap(const char* filename,
                             if (count == 5) break;
                         }
                         file.close();
+                        int packs = 0;
+                        for (int i = 0; i < entityCounts[0][3]; i++){
+                            if (roomEntities[0][3][i] == ')') packs = ENT_ENERGY_PACK;
+                        }
+                        if (packs == 1){
+                            roomEntities[0][3][entityCounts[0][3]]++;
+                            entityCounts[0][3]++;
+                        }
                         if (count == 5) return true;
                         else return false;
 
