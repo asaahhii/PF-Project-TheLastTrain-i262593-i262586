@@ -76,7 +76,7 @@ bool loadGameStateFromFile(const char* filename,int& playerFloor, int& playerRoo
     if (!file) return false;
 
     if (f>NUM_FLOORS || r>ROOMS_PER_FLOOR || f<1 || r<1 || invcount>MAX_INVENTORY_CAPACITY || invcount<0) return false;
-    if (e<0 || e>MAX_ENERGY, t<0 || t>MAX_TIME, s<0, trips<0 || trips>3) return false;
+    if (e<0 || e>MAX_ENERGY || t<0 || t>MAX_TIME || s<0 ) return false;
 
     file>>label;
     for (int i=0 ; i<invcount ; i++) 
@@ -95,6 +95,8 @@ bool loadGameStateFromFile(const char* filename,int& playerFloor, int& playerRoo
     }
 
     file >> label >> trips;
+    
+    if (trips<0 || trips>3) return false;
 
     for (int f=0 ; f<NUM_FLOORS ; f++)
     for (int r=0 ; r<ROOMS_PER_FLOOR ; r++) {
@@ -129,21 +131,6 @@ bool loadGameStateFromFile(const char* filename,int& playerFloor, int& playerRoo
     }
     return true;
 }
-bool saveGameStateToFile(const char* filename,
-                         int playerFloor, int playerRoom,
-                         int energy, int time, int score,
-                         const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
-                         const bool objectives[NUM_OBJECTIVES], int emergencyTripsLeft,
-                         const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
-                         const int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR]);
-
-bool loadGameStateFromFile(const char* filename,
-                           int& playerFloor, int& playerRoom,
-                           int& energy, int& time, int& score,
-                           char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount,
-                           bool objectives[NUM_OBJECTIVES], int& emergencyTripsLeft,
-                           char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
-                           int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR]);
 
 void writeGameSummaryReport(const char* filename,
                             int score, int remainingEnergy, int remainingTime,

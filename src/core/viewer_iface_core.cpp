@@ -11,7 +11,7 @@ void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES])
 {
     cout << "==== OBJECTIVES ====" << endl;
 
-    const char* labels [NUM_OBJECTIVES]={"Master Key collected" , "Clue 2 found", "Clue 4 found", "Clue 7 found", "Cabinet unlocked", 
+    const char* labels [NUM_OBJECTIVES]={"Master Key collected" , "Clue 4 found", "Clue 2 found", "Clue 7 found", "Cabinet unlocked", 
         "Train Key collected", "Fuse Collected", "Fuse Installed", "Lift Pass collected", "Lift 2 activated", "Passengar rescued", 
         "Cat Carrier acquired", "Cat secured", "Train prepared", "Mission won", "Mission failed"};
     
@@ -26,6 +26,7 @@ void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES])
 void renderRoomDetails(int floor, int room, 
     const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],int entityCount)
 {
+    if (room<1 || room>ROOMS_PER_FLOOR || floor<1 || floor>NUM_FLOORS) return false;
     cout << "====Floor: " << floor << " Room: " << room << "====" << endl;
 
     if (entityCount==0) {cout << "Hmph disappointing. Nothing to see here -_-" << endl; return;}
@@ -49,10 +50,11 @@ void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int 
     cout << "Inventory: ";
     if (inventoryCount == 0) cout << "(empty)";
     else {
-        for (int i=0 ; i<inventoryCount ; i++) cout << inventory[i] << " " << getEntityName(inventory[i]) << " ";
+        for (int i=0 ; i<inventoryCount ; i++) 
+        cout << inventory[i] << " " << getEntityName(inventory[i]) << " ";
         cout << endl;
-        cout << "Emergency trips left: " << emergencyTripsLeft << endl;
         }
+    cout << "Emergency trips left: " << emergencyTripsLeft << endl;
 }
 
 void renderAsciiBuilding (int playerFloor, int playerRoom)
