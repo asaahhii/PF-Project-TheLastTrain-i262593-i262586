@@ -347,7 +347,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
             if (currentFloor!=4 || currentRoom!=1) {
                 cout << "The Medical Kit is in F4-R1" << endl;
                 return false;}
-            else if (objectives[OBJ_PASSENGER_RESCUED]==true) return false;
+            else if (objectives[OBJ_PASSENGER_RESCUED]==true) {cout << "Passenger is already rescued :D" << endl; return false;}
             else {
                 removeItem(inventory, inventoryCount, itemSymbol);
                 objectives[OBJ_PASSENGER_RESCUED]=true;
@@ -360,7 +360,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
             if (currentFloor!=3 || currentRoom!=3) {
                 cout << "The Cat is in F3-R3" << endl;
                 return false;}
-            else if (objectives[OBJ_CAT_SECURED]==true) return false;
+            else if (objectives[OBJ_CAT_SECURED]==true) {cout << "Cat is already secured :D" << endl; return false;}
             else {
                 removeItem(inventory,inventoryCount,itemSymbol);
                 objectives[OBJ_CAT_SECURED]=true;
@@ -373,6 +373,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
             if (currentFloor!=3 || currentRoom!=4) {
                 cout << "The Fuse is in F3-R4" << endl;
                 return false;}
+            if (objectives[OBJ_FUSE_INSTALLED]==true) {cout << "Fuse is already installed :D" << endl; return false;}
             status=installFuseControlPanel(inventory, inventoryCount, objectives, score);
             if (!status) {cout << "Fuse cannot be installed!" << endl; return false;}
             else cout << "Fuse installed! Lift 2 can now be powered." << endl;
@@ -428,9 +429,9 @@ bool handleUnlockCabinetCommand(const char* code, int currentFloor, int currentR
         return false;}
 
         bool flag=false;
-        for (int i=0 ; i<entityCount-1 ; i++)
+        for (int i=0 ; i<entityCount ; i++)
         if (ENT_CABINET_TRAIN_KEY==roomEntities[4][0][i]) flag=true;
-        if (flag) cout << "The cabinet is empty. There is nothing left to unlock." << endl;
+        if (!flag) cout << "The cabinet is empty. There is nothing left to unlock." << endl;
 
         if (!verifyCabinetCode(code, objectives)) {
         cout << "Wrong code, or you haven't found all the clues yet." << endl;
