@@ -1,0 +1,521 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+Enter your starting Floor and Room (2 3): ===========================================
+                  STATUS
+===========================================
+
+Location: F4-R2
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You picked up the Medical Kit.
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R2
+Energy: 99/100
+Time: 99/100
+Score: 0
+Inventory: % Medical Kit 
+Emergency trips left: 0
+Enter a command: You picked up the Emergency Access Card.
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R2
+Energy: 98/100
+Time: 98/100
+Score: 0
+Inventory: % Medical Kit $ Emergency Access Card 
+Emergency trips left: 3
+Enter a command: You climb through the window to F4-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R1
+Energy: 95/100
+Time: 96/100
+Score: 0
+Inventory: % Medical Kit $ Emergency Access Card 
+Emergency trips left: 3
+Enter a command: You saved the passengar ^_^ !
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R1
+Energy: 94/100
+Time: 95/100
+Score: 100
+Inventory: $ Emergency Access Card 
+Emergency trips left: 3
+Enter a command: You walk through the door to F5-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R1
+Energy: 92/100
+Time: 94/100
+Score: 100
+Inventory: $ Emergency Access Card 
+Emergency trips left: 3
+Enter a command: You found Clue Digit 7! :O
+====Floor: 5 Room: 1====
+OH (°ㅁ°)! You see:
+7 Clue Digit 7
+^ Cabinet / Train Key
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R1
+Energy: 91/100
+Time: 93/100
+Score: 110
+Inventory: $ Emergency Access Card 
+Emergency trips left: 3
+Enter a command: You walk through the door to F5-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R2
+Energy: 89/100
+Time: 92/100
+Score: 110
+Inventory: $ Emergency Access Card 
+Emergency trips left: 3
+Enter a command: You walk through the door to F5-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R3
+Energy: 87/100
+Time: 91/100
+Score: 110
+Inventory: $ Emergency Access Card 
+Emergency trips left: 3
+Enter a command: You picked up the Cat Carrier.
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R3
+Energy: 86/100
+Time: 90/100
+Score: 110
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 3
+Enter a command: You climb through the window to F5-R4
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R4
+Energy: 83/100
+Time: 88/100
+Score: 110
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 3
+Enter a command: Observation Token used: +15 time.
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R4
+Energy: 82/100
+Time: 100/100
+Score: 110
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 3
+Enter a command: You ride the lift to F4-R4
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R4
+Energy: 78/100
+Time: 97/100
+Score: 110
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 2
+Enter a command: You walk through the door to F4-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R3
+Energy: 76/100
+Time: 96/100
+Score: 110
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 2
+Enter a command: You found Clue Digit 2! :O
+====Floor: 4 Room: 3====
+OH (°ㅁ°)! You see:
+2 Clue Digit 2
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R3
+Energy: 75/100
+Time: 95/100
+Score: 120
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 2
+Enter a command: You walk through the door to F4-R4
+===========================================
+                  STATUS
+===========================================
+
+Location: F4-R4
+Energy: 73/100
+Time: 94/100
+Score: 120
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 2
+Enter a command: You ride the lift to F2-R4
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R4
+Energy: 69/100
+Time: 91/100
+Score: 120
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 1
+Enter a command: You walk through the door to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 67/100
+Time: 90/100
+Score: 120
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 1
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 63/100
+Time: 87/100
+Score: 120
+Inventory: $ Emergency Access Card @ Cat Carrier 
+Emergency trips left: 1
+Enter a command: You picked up the Master Key.
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 62/100
+Time: 86/100
+Score: 130
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
+Emergency trips left: 1
+Enter a command: You climb through the window to F1-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R1
+Energy: 59/100
+Time: 84/100
+Score: 130
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
+Emergency trips left: 1
+Enter a command: You walk through the door to F2-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R1
+Energy: 57/100
+Time: 83/100
+Score: 130
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
+Emergency trips left: 1
+Enter a command: You walk through the door to F3-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 55/100
+Time: 82/100
+Score: 130
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
+Emergency trips left: 1
+Enter a command: You unlock the door with the Master Key and go through to F3-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R2
+Energy: 53/100
+Time: 81/100
+Score: 130
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
+Emergency trips left: 1
+Enter a command: You found Clue Digit 4! :O
+====Floor: 3 Room: 2====
+OH (°ㅁ°)! You see:
+4 Clue Digit 4
+* Fuse
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R2
+Energy: 52/100
+Time: 80/100
+Score: 140
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
+Emergency trips left: 1
+Enter a command: You picked up the Fuse.
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R2
+Energy: 51/100
+Time: 79/100
+Score: 140
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key * Fuse 
+Emergency trips left: 1
+Enter a command: You climb through the window to F3-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R3
+Energy: 48/100
+Time: 77/100
+Score: 140
+Inventory: $ Emergency Access Card @ Cat Carrier < Master Key * Fuse 
+Emergency trips left: 1
+Enter a command: You rescued the cat ^_^ !
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R3
+Energy: 47/100
+Time: 76/100
+Score: 240
+Inventory: $ Emergency Access Card < Master Key * Fuse 
+Emergency trips left: 1
+Enter a command: You walk through the door to F3-R4
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R4
+Energy: 45/100
+Time: 75/100
+Score: 240
+Inventory: $ Emergency Access Card < Master Key * Fuse 
+Emergency trips left: 1
+Enter a command: You picked up the Lift Pass.
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R4
+Energy: 44/100
+Time: 74/100
+Score: 260
+Inventory: $ Emergency Access Card < Master Key * Fuse ( Lift Pass 
+Emergency trips left: 1
+Enter a command: Fuse installed! Lift 2 can now be powered.
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R4
+Energy: 43/100
+Time: 73/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You walk through the door to F3-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R3
+Energy: 41/100
+Time: 72/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You climb through the window to F3-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R2
+Energy: 38/100
+Time: 70/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You unlock the door with the Master Key and go through to F3-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 36/100
+Time: 69/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You walk through the door to F2-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R1
+Energy: 34/100
+Time: 68/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You walk through the door to F1-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R1
+Energy: 32/100
+Time: 67/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You climb through the window to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 29/100
+Time: 65/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 25/100
+Time: 62/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You walk through the door to F2-R4
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R4
+Energy: 23/100
+Time: 61/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You ride the lift to F5-R4
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R4
+Energy: 19/100
+Time: 58/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You climb through the window to F5-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R3
+Energy: 16/100
+Time: 56/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You walk through the door to F5-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R2
+Energy: 14/100
+Time: 55/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You walk through the door to F5-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R1
+Energy: 12/100
+Time: 54/100
+Score: 280
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: Click! The cabinet opens. Collect the Train Key (^).
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R1
+Energy: 11/100
+Time: 53/100
+Score: 310
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
+Emergency trips left: 1
+Enter a command: You picked up the Train Key.
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R1
+Energy: 10/100
+Time: 52/100
+Score: 320
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass ^ Cabinet / Train Key 
+Emergency trips left: 1
+Enter a command: You walk through the door to F5-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R2
+Energy: 8/100
+Time: 51/100
+Score: 320
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass ^ Cabinet / Train Key 
+Emergency trips left: 1
+Enter a command: The train is ready. You made it out!
+VICTORY! Final score: 520

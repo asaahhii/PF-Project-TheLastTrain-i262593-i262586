@@ -1,0 +1,69 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+Enter your starting Floor and Room (2 3): ===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You picked up the Master Key.
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 99/100
+Time: 99/100
+Score: 10
+Inventory: < Master Key 
+Emergency trips left: 0
+Enter a command: Game saved.
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 99/100
+Time: 99/100
+Score: 10
+Inventory: < Master Key 
+Emergency trips left: 0
+Enter a command: You climb through the window to F1-R1
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R1
+Energy: 96/100
+Time: 97/100
+Score: 10
+Inventory: < Master Key 
+Emergency trips left: 0
+Enter a command: Game loaded.
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 99/100
+Time: 99/100
+Score: 10
+Inventory: < Master Key 
+Emergency trips left: 0
+Enter a command: That is not here
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 99/100
+Time: 99/100
+Score: 10
+Inventory: < Master Key 
+Emergency trips left: 0
+Enter a command: GAME OVER. Final score: 10

@@ -1,0 +1,223 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+Enter your starting Floor and Room (2 3): ===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 96/100
+Time: 97/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 92/100
+Time: 94/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 88/100
+Time: 91/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 84/100
+Time: 88/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 80/100
+Time: 85/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 76/100
+Time: 82/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 72/100
+Time: 79/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 68/100
+Time: 76/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 64/100
+Time: 73/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 60/100
+Time: 70/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 56/100
+Time: 67/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 52/100
+Time: 64/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 48/100
+Time: 61/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 44/100
+Time: 58/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 40/100
+Time: 55/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 36/100
+Time: 52/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 32/100
+Time: 49/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F1-R2
+===========================================
+                  STATUS
+===========================================
+
+Location: F1-R2
+Energy: 28/100
+Time: 46/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: You ride the lift to F2-R3
+===========================================
+                  STATUS
+===========================================
+
+Location: F2-R3
+Energy: 24/100
+Time: 43/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: GAME OVER. Final score: 0
