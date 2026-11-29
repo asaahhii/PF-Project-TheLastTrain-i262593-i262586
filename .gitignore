@@ -9,7 +9,9 @@ test_viewer.cpp
 test_logger
 test_logger.cpp
 show_map.cpp
+show_map
 test_show_map.cpp
+last_train.exe
 
 # Mac system files
 .DS_Store
