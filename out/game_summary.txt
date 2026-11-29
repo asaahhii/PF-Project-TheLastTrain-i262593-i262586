@@ -1,15 +1,15 @@
-Result: DEFEAT
-Score: 270
-Remaining Energy: 15
-Remaining Time: 8
+Result: VICTORY
+Score: 520
+Remaining Energy: 7
+Remaining Time: 50
 
 OBJECTIVES: 
 Master Key collected: [X]	Score: 10
 Clue 4 found: [X]	Score: 10
-Clue 2 found: [ ]
+Clue 2 found: [X]	Score: 10
 Clue 7 found: [X]	Score: 10
-Cabinet unlocked: [ ]
-Train Key collected: [ ]
+Cabinet unlocked: [X]	Score: 30
+Train Key collected: [X]	Score: 10
 Fuse Collected: [X]	Score: 0
 Fuse Installed: [X]	Score: 20
 Lift Pass collected: [X]	Score: 20
@@ -17,11 +17,11 @@ Lift 2 activated: [X]	Score: 0
 Passenger rescued: [X]	Score: 100
 Cat Carrier acquired: [X]	Score: 0
 Cat secured: [X]	Score: 100
-Train prepared: [ ]
-Mission won: [ ]
-Mission failed: [X]	Score: 0
+Train prepared: [X]	Score: 100
+Mission won: [X]	Score: 100
+Mission failed: [ ]
 
 SESSION AUDIT: 
-Points from objectives: 270
-Final score: 270
+Points from objectives: 520
+Final score: 520
 AUDIT: OK
