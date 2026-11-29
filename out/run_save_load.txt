@@ -1,7 +1,13 @@
 ===========================================
  THE LAST TRAIN - SIMULATION INITIALIZED   
 ===========================================
-Enter your starting Floor and Room (2 3): ===========================================
+Enter your starting Floor and Room (2 3): F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
                   STATUS
 ===========================================
 
@@ -12,6 +18,12 @@ Score: 0
 Inventory: (empty)
 Emergency trips left: 0
 Enter a command: You picked up the Master Key.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -23,6 +35,12 @@ Score: 10
 Inventory: < Master Key 
 Emergency trips left: 0
 Enter a command: Game saved.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -34,6 +52,12 @@ Score: 10
 Inventory: < Master Key 
 Emergency trips left: 0
 Enter a command: You climb through the window to F1-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [ P ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -45,6 +69,12 @@ Score: 10
 Inventory: < Master Key 
 Emergency trips left: 0
 Enter a command: Game loaded.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -56,6 +86,12 @@ Score: 10
 Inventory: < Master Key 
 Emergency trips left: 0
 Enter a command: That is not here
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================

@@ -18,3 +18,10 @@ move 1 2
 move 2 3
 move 1 2
 move 2 3
+move 1 2
+move 2 3
+move 1 2
+move 2 3
+move 1 2
+move 2 3
+move 1 2

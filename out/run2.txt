@@ -1,7 +1,13 @@
 ===========================================
  THE LAST TRAIN - SIMULATION INITIALIZED   
 ===========================================
-Enter your starting Floor and Room (2 3): ===========================================
+Enter your starting Floor and Room (2 3): F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [ P ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
                   STATUS
 ===========================================
 
@@ -12,6 +18,12 @@ Score: 0
 Inventory: (empty)
 Emergency trips left: 0
 Enter a command: You picked up the Medical Kit.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [ P ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -23,6 +35,12 @@ Score: 0
 Inventory: % Medical Kit 
 Emergency trips left: 0
 Enter a command: You picked up the Emergency Access Card.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [ P ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -34,6 +52,12 @@ Score: 0
 Inventory: % Medical Kit $ Emergency Access Card 
 Emergency trips left: 3
 Enter a command: You climb through the window to F4-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [ P ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -44,7 +68,13 @@ Time: 96/100
 Score: 0
 Inventory: % Medical Kit $ Emergency Access Card 
 Emergency trips left: 3
-Enter a command: You saved the passengar ^_^ !
+Enter a command: You saved the passenger ^_^ !
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [ P ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -55,7 +85,13 @@ Time: 95/100
 Score: 100
 Inventory: $ Emergency Access Card 
 Emergency trips left: 3
-Enter a command: You walk through the door to F5-R1
+Enter a command: You take the stairs to F5-R1
+F5  [ P ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -71,6 +107,12 @@ Enter a command: You found Clue Digit 7! :O
 OH (°ㅁ°)! You see:
 7 Clue Digit 7
 ^ Cabinet / Train Key
+F5  [ P ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -82,6 +124,12 @@ Score: 110
 Inventory: $ Emergency Access Card 
 Emergency trips left: 3
 Enter a command: You walk through the door to F5-R2
+F5  [   ] D  [ P ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -93,6 +141,12 @@ Score: 110
 Inventory: $ Emergency Access Card 
 Emergency trips left: 3
 Enter a command: You walk through the door to F5-R3
+F5  [   ] D  [   ] D  [ P ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -104,6 +158,12 @@ Score: 110
 Inventory: $ Emergency Access Card 
 Emergency trips left: 3
 Enter a command: You picked up the Cat Carrier.
+F5  [   ] D  [   ] D  [ P ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -115,6 +175,12 @@ Score: 110
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 3
 Enter a command: You climb through the window to F5-R4
+F5  [   ] D  [   ] D  [   ] W  [ P ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -126,6 +192,12 @@ Score: 110
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 3
 Enter a command: Observation Token used: +15 time.
+F5  [   ] D  [   ] D  [   ] W  [ P ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -137,6 +209,12 @@ Score: 110
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 3
 Enter a command: You ride the lift to F4-R4
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [ P ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -148,6 +226,12 @@ Score: 110
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 2
 Enter a command: You walk through the door to F4-R3
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [ P ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -162,6 +246,12 @@ Enter a command: You found Clue Digit 2! :O
 ====Floor: 4 Room: 3====
 OH (°ㅁ°)! You see:
 2 Clue Digit 2
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [ P ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -173,6 +263,12 @@ Score: 120
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 2
 Enter a command: You walk through the door to F4-R4
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [ P ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -184,6 +280,12 @@ Score: 120
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 2
 Enter a command: You ride the lift to F2-R4
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [ P ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -195,6 +297,12 @@ Score: 120
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 1
 Enter a command: You walk through the door to F2-R3
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [ P ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -206,6 +314,12 @@ Score: 120
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 1
 Enter a command: You ride the lift to F1-R2
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -217,6 +331,12 @@ Score: 120
 Inventory: $ Emergency Access Card @ Cat Carrier 
 Emergency trips left: 1
 Enter a command: You picked up the Master Key.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -228,6 +348,12 @@ Score: 130
 Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
 Emergency trips left: 1
 Enter a command: You climb through the window to F1-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [ P ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -238,7 +364,13 @@ Time: 84/100
 Score: 130
 Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
 Emergency trips left: 1
-Enter a command: You walk through the door to F2-R1
+Enter a command: You take the stairs to F2-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [ P ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -249,7 +381,13 @@ Time: 83/100
 Score: 130
 Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
 Emergency trips left: 1
-Enter a command: You walk through the door to F3-R1
+Enter a command: You take the stairs to F3-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -261,6 +399,12 @@ Score: 130
 Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
 Emergency trips left: 1
 Enter a command: You unlock the door with the Master Key and go through to F3-R2
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [ P ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -276,6 +420,12 @@ Enter a command: You found Clue Digit 4! :O
 OH (°ㅁ°)! You see:
 4 Clue Digit 4
 * Fuse
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [ P ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -287,6 +437,12 @@ Score: 140
 Inventory: $ Emergency Access Card @ Cat Carrier < Master Key 
 Emergency trips left: 1
 Enter a command: You picked up the Fuse.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [ P ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -298,6 +454,12 @@ Score: 140
 Inventory: $ Emergency Access Card @ Cat Carrier < Master Key * Fuse 
 Emergency trips left: 1
 Enter a command: You climb through the window to F3-R3
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [ P ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -309,6 +471,12 @@ Score: 140
 Inventory: $ Emergency Access Card @ Cat Carrier < Master Key * Fuse 
 Emergency trips left: 1
 Enter a command: You rescued the cat ^_^ !
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [ P ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -320,6 +488,12 @@ Score: 240
 Inventory: $ Emergency Access Card < Master Key * Fuse 
 Emergency trips left: 1
 Enter a command: You walk through the door to F3-R4
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [ P ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -331,6 +505,12 @@ Score: 240
 Inventory: $ Emergency Access Card < Master Key * Fuse 
 Emergency trips left: 1
 Enter a command: You picked up the Lift Pass.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [ P ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -342,6 +522,12 @@ Score: 260
 Inventory: $ Emergency Access Card < Master Key * Fuse ( Lift Pass 
 Emergency trips left: 1
 Enter a command: Fuse installed! Lift 2 can now be powered.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [ P ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -353,6 +539,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You walk through the door to F3-R3
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [ P ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -364,6 +556,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You climb through the window to F3-R2
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [ P ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -375,6 +573,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You unlock the door with the Master Key and go through to F3-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -385,7 +589,13 @@ Time: 69/100
 Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
-Enter a command: You walk through the door to F2-R1
+Enter a command: You take the stairs to F2-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [ P ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -396,7 +606,13 @@ Time: 68/100
 Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
-Enter a command: You walk through the door to F1-R1
+Enter a command: You take the stairs to F1-R1
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [ P ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -408,6 +624,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You climb through the window to F1-R2
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [ P ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -419,6 +641,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You ride the lift to F2-R3
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [ P ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -430,6 +658,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You walk through the door to F2-R4
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [ P ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -441,6 +675,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You ride the lift to F5-R4
+F5  [   ] D  [   ] D  [   ] W  [ P ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -452,6 +692,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You climb through the window to F5-R3
+F5  [   ] D  [   ] D  [ P ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -463,6 +709,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You walk through the door to F5-R2
+F5  [   ] D  [ P ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -474,6 +726,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You walk through the door to F5-R1
+F5  [ P ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -485,6 +743,12 @@ Score: 280
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: Click! The cabinet opens. Collect the Train Key (^).
+F5  [ P ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -496,6 +760,12 @@ Score: 310
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass 
 Emergency trips left: 1
 Enter a command: You picked up the Train Key.
+F5  [ P ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================
@@ -507,6 +777,29 @@ Score: 320
 Inventory: $ Emergency Access Card < Master Key ( Lift Pass ^ Cabinet / Train Key 
 Emergency trips left: 1
 Enter a command: You walk through the door to F5-R2
+F5  [   ] D  [ P ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F5-R2
+Energy: 8/100
+Time: 51/100
+Score: 320
+Inventory: $ Emergency Access Card < Master Key ( Lift Pass ^ Cabinet / Train Key 
+Emergency trips left: 1
+Enter a command: Game saved.
+F5  [   ] D  [ P ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [   ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
 ===========================================
                   STATUS
 ===========================================

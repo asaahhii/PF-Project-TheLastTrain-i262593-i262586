@@ -44,4 +44,5 @@ move 5 1
 unlock 427
 collect ^
 move 5 2
+save
 use ^

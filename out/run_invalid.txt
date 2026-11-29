@@ -1,4 +1,206 @@
 ===========================================
  THE LAST TRAIN - SIMULATION INITIALIZED   
 ===========================================
-Enter your starting Floor and Room (2 3): 
+Enter your starting Floor and Room (2 3): Please type two numbers.
+Enter your starting Floor and Room (2 3): Invalid Starting Room
+Enter your starting Floor and Room (2 3): Invalid Starting Room
+Enter your starting Floor and Room (2 3): F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: The door is locked. You need the Master Key.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: No direct path
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: That is not here
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: Oh no! You dont have Master Key:(
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: Aw there is no cabinet here :(
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: Usage: move <floor> <room>
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: Usage: collect <symbol>
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: Try Again. (Type help for menu)
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: Unknown command. Type help.
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: Commands: 
+move <floor> <room>
+inspect
+collect <symbol>
+use <symbol>
+unlock <code>
+map
+objectives
+save
+load
+help
+quit
+
+Map: D-door, W-window, L-locked, #-solid wall, L1-lift 1, L2-lift 2
+F5  [   ] D  [   ] D  [   ] W  [   ]
+F4  [   ] W  [   ] #  [   ] D  [   ]
+F3  [ P ] L  [   ] W  [   ] D  [   ]
+F2  [   ] D  [   ] L1 [   ] D  [   ]
+F1  [   ] W  [   ] L1 [   ] D  [   ]
+     R1       R2        R3      R4     
+===========================================
+                  STATUS
+===========================================
+
+Location: F3-R1
+Energy: 100/100
+Time: 100/100
+Score: 0
+Inventory: (empty)
+Emergency trips left: 0
+Enter a command: GAME OVER. Final score: 0

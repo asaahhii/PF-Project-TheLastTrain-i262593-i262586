@@ -8,7 +8,7 @@ Release tag: v1.0.262593-262586
 
 ## Folder structure
 | Folder | Contents |
-
+|---|---|
 | `include/` | Header files (the contract between modules) |
 | `src/core/` | Source files |
 | `data/` | `building.txt`, `initial-state.txt` and the test input scripts |
@@ -18,12 +18,12 @@ Release tag: v1.0.262593-262586
 
 ## Source files
 | File | Purpose |
-
+|---|---|
 | `main_core.cpp` | Creates the game state, loads the map and initial state, starts the game |
 | `level.cpp` | Parses `building.txt` and `initial-state.txt`, validates the starting room |
 | `physics.cpp` | Room connectivity, traversal rules, resource and score changes, inventory |
 | `switches.cpp` | Lift conditions, fuse installation, cabinet code check |
-| `simulator.cpp` | Game loop and the command handlers (move, inspect, collect, use, unlock) |
+| `simulator.cpp` | Game loop, the command handlers (move, inspect, collect, use, unlock) and the session log |
 | `viewer_iface_core.cpp` | Dashboard, room details, building map, objectives checklist |
 | `logger.cpp` | Save, load and the final summary report |
 | `util.cpp` | Small helpers (clamp, string compare, header printing) |
@@ -41,7 +41,8 @@ digits to open a cabinet containing the Train Key, restores Lift 2, and prepares
 before Energy or Time runs out. The maximum score is 520.
 
 The project is procedural. It uses no structs and no classes, only primitive types and
-fixed-size arrays. No dynamic memory is used.
+arrays. The session log in `simulator.cpp` uses dynamic memory: a heap array of strings
+that grows as commands are entered and is freed with `delete[]` when the game ends.
 
 ## Run
 Run from the repository root, because all file paths are relative.
@@ -52,7 +53,8 @@ mkdir -p out
 1. Type a starting floor and room, for example `4 2`. The start is checked: both the
    Reception (F1-R2) and the Train Platform (F5-R2) must be reachable from it without
    the locked door.
-2. Type commands at the `Enter a command:` prompt.
+2. Type commands at the `Enter a command:` prompt. The map and status are shown after
+   every action.
 
 
 
@@ -78,7 +80,7 @@ Invalid or rejected actions print a message and cost no Energy or Time.
 ## Files written at run time
 - `out/savegame.txt`: snapshot of the game, used by `load`
 - `out/game_summary.txt`: final report (result, score, remaining Energy and Time,
-  objective checklist and a score audit)
+  objective checklist, a score audit and a log of every command)
 
 ## Test scripts and expected results
 Each script is fed to the game through input redirection.
@@ -86,8 +88,8 @@ Each script is fed to the game through input redirection.
 | Script | Command | Expected result |
 |---|---|---|
 | `data/test_win.txt` | `./last_train < data/test_win.txt` | VICTORY, score 520, `AUDIT: OK` |
-| `data/test_invalid.txt` | `./last_train < data/test_invalid.txt` | Every bad input rejected, score 0, Energy 100, Time 50 |
-| `data/test_fail_time.txt` | `./last_train < data/test_fail_time.txt` | DEFEAT, Time reaches 0 |
+| `data/test_invalid.txt` | `./last_train < data/test_invalid.txt` | Every bad input rejected, score 0, Energy 100, Time 100 |
+| `data/test_fail_energy.txt` | `./last_train < data/test_fail_energy.txt` | DEFEAT, Energy reaches 0 |
 | `data/test_save_load.txt` | `./last_train < data/test_save_load.txt` | State restored after `load` |
 
 ## Verifying determinism
@@ -106,9 +108,5 @@ No output from `diff` means both runs are identical.
 and `savegame.txt`.
 
 ## Division of work
--Ali Asghar: `util.cpp`, `level.cpp`, `physics.cpp`, `switches.cpp`
--Noor Ul Ain: `viewer_iface_core.cpp`, `logger.cpp`, `simulator.cpp`
-
-## Build
-bash:
-g++ -std=c++17 -Wall -Wextra -Iinclude src/core/*.cpp -o last_train
+- Ali Asghar: `util.cpp`, `level.cpp`, `physics.cpp`, `switches.cpp`
+- Noor Ul Ain: `viewer_iface_core.cpp`, `logger.cpp`, `simulator.cpp`

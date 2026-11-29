@@ -8,6 +8,8 @@ test_level.cpp
 test_viewer.cpp
 test_logger
 test_logger.cpp
+show_map.cpp
+test_show_map.cpp
 
 # Mac system files
 .DS_Store
