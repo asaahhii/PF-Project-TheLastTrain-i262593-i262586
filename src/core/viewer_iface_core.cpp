@@ -26,7 +26,7 @@ void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES])
 void renderRoomDetails(int floor, int room, 
     const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],int entityCount)
 {
-    if (room<1 || room>ROOMS_PER_FLOOR || floor<1 || floor>NUM_FLOORS) return false;
+    if (room<1 || room>ROOMS_PER_FLOOR || floor<1 || floor>NUM_FLOORS) return;
     cout << "====Floor: " << floor << " Room: " << room << "====" << endl;
 
     if (entityCount==0) {cout << "Hmph disappointing. Nothing to see here -_-" << endl; return;}
@@ -48,7 +48,7 @@ void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int 
     cout << "Time: " << time << "/" << MAX_TIME << endl;
     cout << "Score: " << score << endl;
     cout << "Inventory: ";
-    if (inventoryCount == 0) cout << "(empty)";
+    if (inventoryCount == 0) cout << "(empty)" << endl;
     else {
         for (int i=0 ; i<inventoryCount ; i++) 
         cout << inventory[i] << " " << getEntityName(inventory[i]) << " ";
