@@ -1,5 +1,6 @@
 #include "level.h"
 #include "util.h"
+#include "physics.h"
 #include <fstream>
 #include <string>
 #include <iostream>
@@ -69,6 +70,14 @@ bool loadBuildingMap(const char* filename,
                             if (count == 5) break;
                         }
                         file.close();
+                        int packs = 0;
+                        for (int i = 0; i < entityCounts[0][3]; i++){
+                            if (roomEntities[0][3][i] == ')') packs++;
+                        }
+                        if (packs == 1){
+                            roomEntities[0][3][entityCounts[0][3]] = ENT_ENERGY_PACK;
+                            entityCounts[0][3]++;
+                        }
                         if (count == 5) return true;
                         else return false;
 
@@ -202,3 +211,75 @@ bool loadInitialState(const char* filename,
                         else return false;
                       }
 
+bool validateStartingRoom(int startFloor, int startRoom,
+                          const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1]){
+                             if (startFloor < 1 || startFloor > NUM_FLOORS) return false;
+                             if (startRoom < 1 || startRoom > ROOMS_PER_FLOOR) return false;
+                             bool visited[NUM_FLOORS][ROOMS_PER_FLOOR] = {false};
+                             visited[startFloor-1][startRoom-1] = true;
+                             bool changed = true;
+                             while (changed){
+                                changed = false;
+                                for (int i = 0; i < NUM_FLOORS; i++){
+                                    for (int j = 0; j < ROOMS_PER_FLOOR; j++){
+                                        if (!visited[i][j]) continue;
+                                        for (int k = 0; k < NUM_FLOORS; k++){
+                                            for (int l = 0; l < ROOMS_PER_FLOOR; l++){
+                                                if (visited[k][l]) continue;
+                                                char constant;
+                                                if (isDirectlyConnected(i+1, j+1, k+1, l+1, horizontalConn, constant)){
+                                                    if (constant != CONN_LOCKED_DOOR){
+                                                        visited[k][l] = true;
+                                                        changed = true;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                             }
+                             if (visited[0][1] && visited[4][1]) return true;
+                             else return false;
+                          }
+
+
+const char* getEntityName(char entitySymbol){
+    switch (entitySymbol){
+        case ENT_MASTER_KEY:
+            return "Master Key";
+        case ENT_ENERGY_PACK:
+            return "Energy Pack";
+        case ENT_EMERGENCY_TOOLKIT:
+            return "Emergency Toolkit";
+        case ENT_CLUE_4:
+            return "Clue Digit 4";
+        case ENT_FUSE:
+            return "Fuse";
+        case ENT_CAT:
+            return "Cat";
+        case ENT_CONTROL_PANEL:
+            return "Control Panel";
+        case ENT_LIFT_PASS:
+            return "Lift Pass";
+        case ENT_PASSENGER:
+            return "Injured Passenger";
+        case ENT_MEDICAL_KIT:
+            return "Medical Kit";
+        case ENT_EMERGENCY_CARD:
+            return "Emergency Access Card";
+        case ENT_CLUE_2:
+            return "Clue Digit 2";
+        case ENT_CLUE_7:
+            return "Clue Digit 7";
+        case ENT_CABINET_TRAIN_KEY:
+            return "Cabinet / Train Key";
+        case ENT_CAT_CARRIER:
+            return "Cat Carrier";
+        case ENT_OBSERVATION_TOKEN:
+            return "Observation Token";
+        case ENT_NONE:
+            return "Empty";
+        default:
+            return "Unknown";
+    }
+}
