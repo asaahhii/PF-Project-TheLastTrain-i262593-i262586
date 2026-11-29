@@ -14,6 +14,46 @@ using namespace std;
 
 // Modular simulation loop using primitive variables
 
+// ---- Session log: a dynamic array of C-strings that doubles when full ----
+static void appendLog(char**& log, int& count, int& cap, const string& entry) {
+    if (count == cap) {
+        int newCap = (cap == 0) ? 8 : cap * 2;
+        char** bigger = new char*[newCap];
+        for (int i = 0; i < count; i++) bigger[i] = log[i];
+        delete[] log;
+        log = bigger;
+        cap = newCap;
+    }
+    int len = entry.length();
+    log[count] = new char[len + 1];
+    for (int i = 0; i < len; i++) log[count][i] = entry[i];
+    log[count][len] = '\0';
+    count++;
+}
+
+static void addLogEntry(char**& log, int& count, int& cap, const string& command,
+                        int floor, int room, int energy, int time, int score) {
+    ostringstream out;
+    out << (count + 1) << ". " << command << " -> F" << floor << "-R" << room
+        << "  E:" << energy << " T:" << time << " S:" << score;
+    appendLog(log, count, cap, out.str());
+}
+
+static void writeSessionLog(const char* filename, char** log, int count) {
+    ofstream file(filename, ios::app);
+    if (!file) return;
+    file << "\nSESSION LOG (" << count << " entries):" << endl;
+    for (int i = 0; i < count; i++) file << log[i] << endl;
+}
+
+static void freeLog(char**& log, int& count, int& cap) {
+    for (int i = 0; i < count; i++) delete[] log[i];
+    delete[] log;
+    log = nullptr;
+    count = 0;
+    cap = 0;
+}
+
 void runSimulation(int& playerFloor, int& playerRoom,
     int& energy, int& time, int& score,
     char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount,
@@ -25,6 +65,10 @@ void runSimulation(int& playerFloor, int& playerRoom,
         int f,r; 
         string start;
         bool status;
+        char** sessionLog = nullptr;
+        int logCount = 0;
+        int logCap = 0;
+        string pending = "";
 
         while (true){ 
         cout << "Enter your starting Floor and Room (2 3): ";
@@ -37,10 +81,16 @@ void runSimulation(int& playerFloor, int& playerRoom,
         if (!status) {cout << "Invalid Starting Room" << endl; continue;}
         playerFloor=f;
         playerRoom=r;
+        addLogEntry(sessionLog, logCount, logCap, "START", playerFloor, playerRoom, energy, time, score);
         break;
         }
 
         while (true) {
+            if (pending != "") {
+                addLogEntry(sessionLog, logCount, logCap, pending, playerFloor, playerRoom, energy, time, score);
+                pending = "";
+            }
+            renderAsciiBuilding(playerFloor, playerRoom);
             renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount,emergencyTripsLeft);
             string line;
             string command;
@@ -48,6 +98,7 @@ void runSimulation(int& playerFloor, int& playerRoom,
             char symbol=' ';
             cout << "Enter a command: ";
             if (!getline(cin,line)) break;
+            pending = line;
 
             istringstream in(line);
             in >> command;
@@ -101,17 +152,17 @@ void runSimulation(int& playerFloor, int& playerRoom,
 
             else if (command == "help") {
             cout << "Commands: " << endl; 
-            cout << "Move <floor> <room>" << endl;
-            cout << "Inspect" << endl;
-            cout << "Collect <symbol>" << endl;
-            cout << "Use <symbol>" << endl;
-            cout << "Unlock <code>" << endl;
-            cout << "Map" << endl;
-            cout << "Objectives" << endl;
-            cout << "Save" << endl;
-            cout << "Load" << endl;
-            cout << "Help" << endl;
-            cout << "Quit" << endl; 
+            cout << "move <floor> <room>" << endl;
+            cout << "inspect" << endl;
+            cout << "collect <symbol>" << endl;
+            cout << "use <symbol>" << endl;
+            cout << "unlock <code>" << endl;
+            cout << "map" << endl;
+            cout << "objectives" << endl;
+            cout << "save" << endl;
+            cout << "load" << endl;
+            cout << "help" << endl;
+            cout << "quit" << endl; 
             cout << endl << "Map: D-door, W-window, L-locked, #-solid wall, L1-lift 1, L2-lift 2\n";}
 
             else if (command == "quit") {
@@ -127,7 +178,14 @@ void runSimulation(int& playerFloor, int& playerRoom,
 
 
 
+        if (pending != "") addLogEntry(sessionLog, logCount, logCap, pending, playerFloor, playerRoom, energy, time, score);
+
+        if (!objectives[OBJ_MISSION_WON] && energy <= 0) cout << "You ran out of Energy." << endl;
+        else if (!objectives[OBJ_MISSION_WON] && time <= 0) cout << "You ran out of Time." << endl;
+
         writeGameSummaryReport("out/game_summary.txt", score, energy, time,objectives, objectives[OBJ_MISSION_WON]);
+        writeSessionLog("out/game_summary.txt", sessionLog, logCount);
+        freeLog(sessionLog, logCount, logCap);
         if (objectives[OBJ_MISSION_WON]) cout << "VICTORY! Final score: " << score << endl;
         else cout << "GAME OVER. Final score: " << score << endl;
     }
@@ -161,8 +219,8 @@ bool handleMoveCommand(int targetFloor, int targetRoom,
         case CONN_DOOR:
         deltaEnergy = COST_MOVE_ORDINARY_ENERGY;
         deltaTime   = COST_MOVE_ORDINARY_TIME;
-        cout << "You walk through the door to F" << targetFloor
-             << "-R" << targetRoom << endl;
+        if (targetFloor != currentFloor) cout << "You take the stairs to F" << targetFloor << "-R" << targetRoom << endl;
+        else cout << "You walk through the door to F" << targetFloor << "-R" << targetRoom << endl;
         break;
 
         case CONN_LOCKED_DOOR:
@@ -345,20 +403,20 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
         switch (itemSymbol) {
             case '%':
             if (currentFloor!=4 || currentRoom!=1) {
-                cout << "The Medical Kit is in F4-R1" << endl;
+                cout << "Use the Medical Kit in F4-R1, where the passenger is." << endl;
                 return false;}
             else if (objectives[OBJ_PASSENGER_RESCUED]==true) {cout << "Passenger is already rescued :D" << endl; return false;}
             else {
                 removeItem(inventory, inventoryCount, itemSymbol);
                 objectives[OBJ_PASSENGER_RESCUED]=true;
                 applyScoreDelta(score,SCORE_RESCUE_PASSENGER);
-                cout << "You saved the passengar ^_^ !" << endl;
+                cout << "You saved the passenger ^_^ !" << endl;
             }
             break;
 
             case '@':
             if (currentFloor!=3 || currentRoom!=3) {
-                cout << "The Cat is in F3-R3" << endl;
+                cout << "Use the Cat Carrier in F3-R3, where the cat is" << endl;
                 return false;}
             else if (objectives[OBJ_CAT_SECURED]==true) {cout << "Cat is already secured :D" << endl; return false;}
             else {
@@ -371,7 +429,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
 
             case '*':
             if (currentFloor!=3 || currentRoom!=4) {
-                cout << "The Fuse is in F3-R4" << endl;
+                cout << "Install the Fuse at the Control Panel in F3-R4." << endl;
                 return false;}
             if (objectives[OBJ_FUSE_INSTALLED]==true) {cout << "Fuse is already installed :D" << endl; return false;}
             status=installFuseControlPanel(inventory, inventoryCount, objectives, score);
@@ -381,7 +439,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
 
             case '^':
             if (currentFloor!=5 || currentRoom!=2) {
-                cout << "The Train Key is in F5-R2" << endl;
+                cout << "Use the Train Key at the train in F5-R2" << endl;
                 return false;}
             
             if (objectives[OBJ_TRAIN_PREPARED]==true) 

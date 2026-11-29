@@ -12,13 +12,13 @@ void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES])
     cout << "==== OBJECTIVES ====" << endl;
 
     const char* labels [NUM_OBJECTIVES]={"Master Key collected" , "Clue 4 found", "Clue 2 found", "Clue 7 found", "Cabinet unlocked", 
-        "Train Key collected", "Fuse Collected", "Fuse Installed", "Lift Pass collected", "Lift 2 activated", "Passengar rescued", 
+        "Train Key collected", "Fuse Collected", "Fuse Installed", "Lift Pass collected", "Lift 2 activated", "Passenger rescued", 
         "Cat Carrier acquired", "Cat secured", "Train prepared", "Mission won", "Mission failed"};
     
     for(int i=0 ; i<NUM_OBJECTIVES ; i++)
     {
-        if (objectives[i]==true) cout << "[O]" << labels[i] << endl;
-        else cout << "[X]"<< labels[i] << endl;
+        if (objectives[i]==true) cout << "[X]" << labels[i] << endl;
+        else cout << "[ ]"<< labels[i] << endl;
     }
 
 }
